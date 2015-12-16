@@ -1,5 +1,3 @@
-
-## Analysis Configuration ##
 The concolic execution can be further configured by specifying an "analysis configuration".
 Analysis configurations can be set up independently of concolic execution tasks.
 This allows to maintain a set of profiles which can be used for several concolic
