@@ -1,4 +1,3 @@
-# JDart Wiki #
 Hi there! Welcome to the wiki for JDart, which serves the purpose of providing information about the configuration and usage of JDart.
 
 ### Configuration ###
