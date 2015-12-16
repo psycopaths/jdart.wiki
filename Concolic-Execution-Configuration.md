@@ -1,4 +1,3 @@
-## Concolic Execution Configuration ##
 Every concolic execution must be part of the regular execution of a Java program. Hence,
 the `target` configuration value for JPF **must** appear in the configuration.
 
