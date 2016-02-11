@@ -7,3 +7,6 @@ Hi there! Welcome to the wiki for JDart, which serves the purpose of providing i
 * [Exploration Configuration](https://github.com/psycopaths/jdart/wiki/Exploration-Configuration)
 * [Symbolic Fields Configuration](https://github.com/psycopaths/jdart/wiki/Symbolic-Fields-Configuration)
 * [Additional Configuration Options](https://github.com/psycopaths/jdart/wiki/Additional-Configuration)
+
+## Contribute to JDart! ##
+* [Project Ideas](https://github.com/psycopaths/jdart/wiki/Projects-for-Future-Work)
